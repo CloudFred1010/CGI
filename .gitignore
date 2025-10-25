@@ -1,45 +1,54 @@
-# Python artifacts
+# Python cache and environment
 __pycache__/
-*.py[cod]
+*.pyc
 *.pyo
 *.pyd
-*.db
-*.sqlite3
-
-# Virtual environments
-venv/
-.env/
+*.pytest_cache/
+*.DS_Store
 .venv/
+venv/
 
-# Environment variables and secrets
-.env
-*.key
-*.pem
-*.crt
-
-# Logs and reports
-*.log
-app/reports/
-coverage/
-htmlcov/
-*.cover
-
-# IDE and OS files
+# IDE settings
 .vscode/
 .idea/
-.DS_Store
-Thumbs.db
 
-# pytest cache
-.pytest_cache/
-.cache/
+# Virtual environment (inside app/src)
+app/src/venv/
 
-# Docker files (to be regenerated per build)
-*.tar
+# Logs, reports, and temp files
+*.log
+*.tmp
+*.out
+*.err
+*.bak
+*.swp
+app/reports/
+
+# Test and coverage files
+htmlcov/
+.coverage
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Docker, Compose, and build artifacts
 *.pid
+*.sock
+*.pid.lock
+*.db
+.env
+.env.local
+.env.test
+.env.prod
 
-# Terraform state (added later in infra repo)
-*.tfstate
-*.tfstate.backup
-.terraform/
-terraform.tfvars
+# Node or frontend build folders (if added later)
+node_modules/
+dist/
+build/
+
+# Bandit and pre-commit cache
+.bandit/
+.pre-commit-config.yaml~
+.pre-commit-hooks.yaml

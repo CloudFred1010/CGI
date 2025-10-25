@@ -1,0 +1,9 @@
+# Bandit configuration for SecureApp
+exclude_dirs:
+  - app/src/venv
+  - venv
+  - __pycache__
+  - app/src/tests/__pycache__
+  - app/reports
+skips: []
+
