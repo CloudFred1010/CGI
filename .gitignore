@@ -1,0 +1,45 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Environment variables and secrets
+.env
+*.key
+*.pem
+*.crt
+
+# Logs and reports
+*.log
+app/reports/
+coverage/
+htmlcov/
+*.cover
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# pytest cache
+.pytest_cache/
+.cache/
+
+# Docker files (to be regenerated per build)
+*.tar
+*.pid
+
+# Terraform state (added later in infra repo)
+*.tfstate
+*.tfstate.backup
+.terraform/
+terraform.tfvars
